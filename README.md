@@ -56,4 +56,4 @@ The database consists of five tables:
 
 9. Repository
 
-GitHub: 
+GitHub: https://github.com/aniq610/dfp40443_lab5.git
