@@ -32,6 +32,8 @@ The database consists of five tables:
 - `schema.sql` — Struktur jadual dan kekangan `lab_loan`
 - `sample_data.sql` — Data contoh termasuk rekod `maintenance`
 - `lab_loan (2).sql` — Fail eksport penuh pangkalan data `lab_loan`
+
+
 6. How to Run the Project
 
 1. Open XAMPP Control Panel.
